@@ -1,0 +1,10 @@
+﻿  Building 'ManualMapDriver' with toolset 'WindowsKernelModeDriver10.0' and the 'Desktop' target platform.
+  manual_map.cpp
+  ManualMapDriver.vcxproj -> C:\Users\test\Desktop\无模块加载驱动\x64\Release\ManualMapDriver.sys
+  Done Adding Additional Store
+  Successfully signed: C:\Users\test\Desktop\\x64\Release\ManualMapDriver.sys
+  
+  Inf2Cat task was skipped as there were no inf files to process
+  
+  DrvCat task was skipped as there was no catalog file to process
+  
